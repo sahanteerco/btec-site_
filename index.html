@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="بوابة التميز BTEC - دوسيات جاهزة، حجز المهام والتقارير، وإرشاد للمشاريع">
+    <title>بوابة التميز BTEC</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader"><div class="spinner"></div></div>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <a href="#home" class="logo"><i class="fas fa-graduation-cap"></i> بوابة التميز BTEC</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#services">الخدمات</a></li>
+                <li><a href="#dossiers">الدوسيات</a></li>
+                <li><a href="#booking">حجز مهمة/تقرير</a></li>
+                <li><a href="#specializations">التخصصات</a></li>
+                <li><a href="#testimonials">آراء العملاء</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home" style="background-image:url('images/cover_abstract.jpg')">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>بوابة التميز BTEC</h1>
+                <p>نحول التحديات الأكاديمية إلى فرص للنجاح والتفوق</p>
+                <p style="font-size:1rem;opacity:.9">دوسيات جاهزة + حجز حل المهام والتقارير + إرشاد للمشاريع</p>
+                <div class="cta-buttons">
+                    <a href="https://wa.me/962795459833" class="btn btn-primary" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> تواصل واتساب</a>
+                    <a href="#dossiers" class="btn btn-secondary"><i class="fas fa-book-open"></i> تصفح الدوسيات</a>
+                    <a href="#booking" class="btn btn-secondary"><i class="fas fa-file-signature"></i> احجز مهمة/تقرير</a>
+                </div>
+            </div>
+            <div class="hero-image"><img src="images/hero.jpg" alt="طلاب يدرسون"></div>
+        </div>
+        <div class="wave-bg"></div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>خدماتنا</h2>
+                <p>خدمات شاملة لدعمك في وحدات BTEC</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon"><i class="fas fa-book"></i></div>
+                    <h3>الدوسيات</h3>
+                    <p>ملخصات حديثة مع أمثلة وتمارين لكل وحدة</p>
+                    <a href="#dossiers" class="btn btn-primary">استعرض الدوسيات</a>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon"><i class="fas fa-tasks"></i></div>
+                    <h3>حل المهام والتقارير</h3>
+                    <p>تنفيذ وفق معايير BTEC مع متابعة وتسليم ضمن الوقت</p>
+                    <a href="#booking" class="btn btn-primary">احجز الآن</a>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon"><i class="fas fa-project-diagram"></i></div>
+                    <h3>إرشاد المشاريع</h3>
+                    <p>خطط تقييم وإرشادات عملية للمستويات L2 و L3</p>
+                    <a href="#contact" class="btn btn-primary">ابدأ استشارة</a>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon"><i class="fas fa-headset"></i></div>
+                    <h3>دعم سريع</h3>
+                    <p>تواصل مباشر عبر واتساب للإجابة على الاستفسارات</p>
+                    <a href="https://wa.me/962795459833" class="btn btn-primary" target="_blank">تواصل سريع</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dossiers -->
+    <section class="specializations" id="dossiers">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>الدوسيات</h2>
+                <p>اضغط “اشترِ نسخة” وسيتم تحويلك لواتساب برسالة تلقائية</p>
+            </div>
+            <div class="specs-grid">
+                <div class="spec-card fade-in">
+                    <img src="images/mechanical.jpg" alt="المبادئ الميكانيكية" style="width:100%;border-radius:12px;margin-bottom:1rem">
+                    <h3>دوسية المبادئ الميكانيكية</h3><p>أمثلة وتمارين تطبيقية</p>
+                    <a href="#" class="btn btn-primary" onclick="buyDossier('المبادئ الميكانيكية')"><i class="fas fa-cart-plus"></i> اشترِ نسخة</a>
+                </div>
+                <div class="spec-card fade-in">
+                    <img src="images/electrical.jpg" alt="المبادئ الكهربائية" style="width:100%;border-radius:12px;margin-bottom:1rem">
+                    <h3>دوسية المبادئ الكهربائية</h3><p>قوانين التيار والجهد والدوائر</p>
+                    <a href="#" class="btn btn-primary" onclick="buyDossier('المبادئ الكهربائية')"><i class="fas fa-cart-plus"></i> اشترِ نسخة</a>
+                </div>
+                <div class="spec-card fade-in">
+                    <img src="images/unit_data.jpg" alt="نمذجة البيانات" style="width:100%;border-radius:12px;margin-bottom:1rem">
+                    <h3>دوسية نمذجة البيانات</h3><p>جداول وتقارير ولوحات معلومات</p>
+                    <a href="#" class="btn btn-primary" onclick="buyDossier('نمذجة البيانات وجداول البيانات')"><i class="fas fa-cart-plus"></i> اشترِ نسخة</a>
+                </div>
+                <div class="spec-card fade-in">
+                    <img src="images/business_abstract.jpg" alt="إدارة الأعمال" style="width:100%;border-radius:12px;margin-bottom:1rem">
+                    <h3>دوسية إدارة الأعمال</h3><p>ملخصات ونماذج تقييم</p>
+                    <a href="#" class="btn btn-primary" onclick="buyDossier('إدارة الأعمال')"><i class="fas fa-cart-plus"></i> اشترِ نسخة</a>
+                </div>
+            </div>
+            <p class="note-line"><strong>تنبيه:</strong> <u>تقديم الطلب والاستفسار مجانيان</u>، وسيتواصل معك المختص لإبلاغك بتكلفة المهمة أو الدوسية قبل البدء.</p>
+        </div>
+    </section>
+
+    <!-- Booking (renamed, not pricing) -->
+    <section class="booking" id="booking" style="background-image:url('images/booking_bg.jpg');background-size:cover;background-position:center">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>حجز حل مهمة أو تقرير</h2>
+                <p>املأ البيانات التالية ليتم تحويلك إلى واتساب برسالة تشمل تفاصيلك</p>
+            </div>
+            <div class="contact-content booking-grid">
+                <div class="contact-form fade-in">
+                    <form id="bookingForm">
+                        <div class="form-group"><label for="grade">الصف</label><select id="grade" name="grade" required><option value="عاشر">عاشر</option><option value="أول ثانوي">أول ثانوي</option><option value="ثاني ثانوي">ثاني ثانوي</option></select></div>
+                        <div class="form-group"><label for="major">التخصص</label><select id="major" name="major" required><option>هندسي</option><option>تكنولوجيا المعلومات</option><option>إدارة الأعمال</option><option>الضيافة</option><option>الزراعي</option><option>الشعر والتجميل</option><option>الفن والتصميم</option><option>الوسائط الإبداعية</option></select></div>
+                        <div class="form-group"><label for="subject">اسم المادة أو رقم الوحدة والجزء</label><input id="subject" name="subject" required placeholder="مثال: رياضيات / الوحدة 3 - الجزء ب"></div>
+                        <div class="form-group"><label for="school">اسم المدرسة</label><input id="school" name="school" placeholder="اسم المدرسة"></div>
+                        <div class="form-group"><label for="notes">ملاحظات إضافية</label><textarea id="notes" name="notes" rows="4" placeholder="أي تفاصيل ترغب بإضافتها"></textarea></div>
+                        <button type="submit" class="btn btn-primary" style="width:100%"><i class="fas fa-calendar-check"></i> احجز الآن</button>
+                        <p class="book-note"><strong>تنبيه:</strong> <u>تقديم الطلب والاستفسار مجانيان</u>، وسيرد عليك المختص بتكلفة المهمة أو الدوسية وآلية التسليم قبل البدء.</p>
+                    </form>
+                </div>
+                <div class="booking-side fade-in">
+                    <img src="images/hero.jpg" alt="طلاب" class="frame-blue">
+                    <ul class="booking-points">
+                        <li><i class="fas fa-check"></i> تسليم ضمن الوقت المطلوب</li>
+                        <li><i class="fas fa-check"></i> تطبيق معايير BTEC</li>
+                        <li><i class="fas fa-check"></i> متابعة عبر واتساب خطوة بخطوة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specializations (limited list) -->
+    <section class="specializations" id="specializations">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>التخصصات المتاحة</h2>
+                <p>التخصصات التي ندعمها حاليًا</p>
+            </div>
+            <div class="specs-grid">
+                <div class="spec-card fade-in"><div class="spec-icon"><i class="fas fa-cogs"></i></div><h3>الهندسي</h3></div>
+                <div class="spec-card fade-in"><div class="spec-icon"><i class="fas fa-laptop-code"></i></div><h3>تكنولوجيا المعلومات</h3></div>
+                <div class="spec-card fade-in"><div class="spec-icon"><i class="fas fa-briefcase"></i></div><h3>إدارة الأعمال</h3></div>
+                <div class="spec-card fade-in"><div class="spec-icon"><i class="fas fa-hotel"></i></div><h3>الضيافة</h3></div>
+                <div class="spec-card fade-in"><div class="spec-icon"><i class="fas fa-seedling"></i></div><h3>الزراعي</h3></div>
+                <div class="spec-card fade-in"><div class="spec-icon"><i class="fas fa-scissors"></i></div><h3>الشعر والتجميل</h3></div>
+                <div class="spec-card fade-in"><div class="spec-icon"><i class="fas fa-palette"></i></div><h3>الفن والتصميم</h3></div>
+                <div class="spec-card fade-in"><div class="spec-icon"><i class="fas fa-photo-film"></i></div><h3>الوسائط الإبداعية</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item fade-in"><span class="stat-number" data-target="500">0</span><span class="stat-label">طالب مستفيد</span></div>
+                <div class="stat-item fade-in"><span class="stat-number" data-target="1200">0</span><span class="stat-label">مشروع منجز</span></div>
+                <div class="stat-item fade-in"><span class="stat-number" data-target="98">0</span><span class="stat-label">نسبة النجاح %</span></div>
+                <div class="stat-item fade-in"><span class="stat-number" data-target="5">0</span><span class="stat-label">سنوات خبرة</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header fade-in"><h2>آراء عملائنا</h2><p>ماذا يقول طلابنا عن خدماتنا</p></div>
+            <div class="testimonial-slider fade-in">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">"خدمة ممتازة وسريعة، ساعدوني في إنجاز مشروعي بوقت قياسي وبجودة عالية. أنصح بشدة بالتعامل معهم"</div>
+                    <div class="testimonial-author"><div class="author-img"><i class="fas fa-user"></i></div><div class="author-info"><h4>أحمد محمد</h4><span>طالب إدارة أعمال</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header fade-in"><h2>تواصل معنا</h2><p>نحن هنا لمساعدتك في رحلتك الأكاديمية</p></div>
+            <div class="contact-content">
+                <div class="contact-form fade-in">
+                    <form id="contactForm">
+                        <div class="form-group"><label for="name">الاسم الكامل</label><input type="text" id="name" name="name" required></div>
+                        <div class="form-group"><label for="email">البريد الإلكتروني</label><input type="email" id="email" name="email" required></div>
+                        <div class="form-group"><label for="phone">رقم الهاتف</label><input type="tel" id="phone" name="phone" required></div>
+                        <div class="form-group"><label for="specialization">التخصص</label><select id="specialization" name="specialization" required><option value="">اختر التخصص</option><option>الهندسي</option><option>تكنولوجيا المعلومات</option><option>إدارة الأعمال</option><option>الضيافة</option><option>الزراعي</option><option>الشعر والتجميل</option><option>الفن والتصميم</option><option>الوسائط الإبداعية</option></select></div>
+                        <div class="form-group"><label for="message">الرسالة</label><textarea id="message" name="message" rows="5" required></textarea></div>
+                        <button type="submit" class="btn btn-primary" style="width:100%"><i class="fas fa-paper-plane"></i> إرسال الرسالة</button>
+                    </form>
+                </div>
+                <div class="contact-info fade-in">
+                    <div class="info-item"><i class="fab fa-whatsapp"></i><div class="info-text"><h4>WhatsApp</h4><p>0795459833</p></div></div>
+                    <div class="info-item"><i class="fas fa-envelope"></i><div class="info-text"><h4>البريد الإلكتروني</h4><p>info@btec-excellence.com</p></div></div>
+                    <div class="info-item"><i class="fas fa-clock"></i><div class="info-text"><h4>ساعات العمل</h4><p>24/7 - دعم على مدار الساعة</p></div></div>
+                    <div class="info-item"><i class="fas fa-map-marker-alt"></i><div class="info-text"><h4>الموقع</h4><p>عمان، الأردن</p></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>عن بوابة التميز</h3>
+                <p>منصتك الأولى للتفوق في BTEC. نقدم حلولاً أكاديمية متكاملة بأعلى معايير الجودة.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <a href="#services">خدماتنا</a><br>
+                <a href="#dossiers">الدوسيات</a><br>
+                <a href="#booking">حجز مهمة/تقرير</a><br>
+                <a href="#testimonials">آراء العملاء</a>
+            </div>
+            <div class="footer-section">
+                <h3>التخصصات</h3>
+                <a href="#specializations">الهندسي</a><br>
+                <a href="#specializations">تكنولوجيا المعلومات</a><br>
+                <a href="#specializations">إدارة الأعمال</a><br>
+                <a href="#specializations">الضيافة</a>
+            </div>
+            <div class="footer-section">
+                <h3>تواصل معنا</h3>
+                <p><i class="fas fa-phone"></i> 0795459833</p>
+                <p><i class="fas fa-envelope"></i> info@btec-excellence.com</p>
+                <p><i class="fas fa-clock"></i> متاحون 24/7</p>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2025 بوابة التميز BTEC. جميع الحقوق محفوظة.</p></div>
+    </footer>
+
+    <a href="https://wa.me/962795459833" class="whatsapp-float" target="_blank" rel="noopener" aria-label="تواصل واتساب"><i class="fab fa-whatsapp"></i></a>
+
+    <script src="js/script.js?v=2"></script>
+</body>
+</html>
